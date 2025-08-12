@@ -1,0 +1,31 @@
+.contact-form {
+  width: 300px;
+  margin: 0 auto;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  display: block;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 20px;
+  border: 3px solid #2f2e2e;
+  border-radius: 5px;
+  box-sizing: border-box;
+  align-items:baseline;
+}
+
+.contact-form button {
+  background-color: #e67675;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-left: 0%;
+}
+
+.contact-form button:hover {
+  background-color: #f5c0c0;
+}
